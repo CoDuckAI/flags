@@ -1,0 +1,397 @@
+$ pnpm format:check && pnpm typecheck && pnpm test:coverage && pnpm build && pnpm publint && pnpm package:smoke && pnpm docs:check && pnpm release:test
+$ prettier --check package.json pnpm-workspace.yaml 'tsconfig*.json' vitest.config.ts 'packages/**/*.{ts,json,md}' 'tests/**/*.ts' 'scripts/**/*.mjs' 'benchmarks/**/*.mjs' 'proof/**/*.mjs' 'examples/**/*.mjs' 'docs/**/*.md' '.github/**/*.yml' README.md SPEC.md SECURITY.md CONTRIBUTING.md CHANGELOG.md RELEASING.md
+Checking formatting...
+All matched files use Prettier code style!
+$ pnpm build && pnpm -r --if-present typecheck && tsc --noEmit -p tsconfig.test.json
+$ pnpm -r --if-present build
+Scope: 6 of 7 workspace projects
+packages/core build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/core build: CLI Building entry: src/index.ts
+packages/core build: CLI Using tsconfig: tsconfig.json
+packages/core build: CLI tsup v8.5.1
+packages/core build: CLI Target: es2022
+packages/core build: CLI Cleaning output folder
+packages/core build: ESM Build start
+packages/core build: CJS Build start
+packages/core build: CJS dist/index.cjs     25.56 KB
+packages/core build: CJS dist/index.cjs.map 45.72 KB
+packages/core build: CJS ⚡️ Build success in 72ms
+packages/core build: ESM dist/index.js     23.98 KB
+packages/core build: ESM dist/index.js.map 44.78 KB
+packages/core build: ESM ⚡️ Build success in 72ms
+packages/core build: DTS Build start
+packages/core build: DTS ⚡️ Build success in 775ms
+packages/core build: DTS dist/index.d.ts  5.02 KB
+packages/core build: DTS dist/index.d.cts 5.02 KB
+packages/core build: Done
+packages/management build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/sdk build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/server build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/sdk build: CLI Building entry: src/index.ts
+packages/server build: CLI Building entry: src/index.ts
+packages/management build: CLI Building entry: src/index.ts
+packages/server build: CLI Using tsconfig: tsconfig.json
+packages/server build: CLI tsup v8.5.1
+packages/sdk build: CLI Using tsconfig: tsconfig.json
+packages/sdk build: CLI tsup v8.5.1
+packages/management build: CLI Using tsconfig: tsconfig.json
+packages/management build: CLI tsup v8.5.1
+packages/sdk build: CLI Target: es2022
+packages/server build: CLI Target: es2022
+packages/management build: CLI Target: es2022
+packages/management build: CLI Cleaning output folder
+packages/management build: ESM Build start
+packages/management build: CJS Build start
+packages/server build: CLI Cleaning output folder
+packages/sdk build: CLI Cleaning output folder
+packages/sdk build: ESM Build start
+packages/sdk build: CJS Build start
+packages/server build: ESM Build start
+packages/server build: CJS Build start
+packages/management build: CJS dist/index.cjs     8.97 KB
+packages/management build: CJS dist/index.cjs.map 14.87 KB
+packages/management build: CJS ⚡️ Build success in 42ms
+packages/management build: ESM dist/index.js     7.72 KB
+packages/management build: ESM dist/index.js.map 14.81 KB
+packages/management build: ESM ⚡️ Build success in 43ms
+packages/sdk build: ESM dist/index.js     18.09 KB
+packages/sdk build: ESM dist/index.js.map 34.95 KB
+packages/sdk build: ESM ⚡️ Build success in 52ms
+packages/server build: ESM dist/index.js     13.60 KB
+packages/server build: ESM dist/index.js.map 25.92 KB
+packages/server build: ESM ⚡️ Build success in 52ms
+packages/server build: CJS dist/index.cjs     15.08 KB
+packages/sdk build: CJS dist/index.cjs     19.60 KB
+packages/sdk build: CJS dist/index.cjs.map 34.98 KB
+packages/sdk build: CJS ⚡️ Build success in 53ms
+packages/server build: CJS dist/index.cjs.map 26.25 KB
+packages/server build: CJS ⚡️ Build success in 53ms
+packages/sdk build: DTS Build start
+packages/server build: DTS Build start
+packages/management build: DTS Build start
+packages/management build: DTS ⚡️ Build success in 1020ms
+packages/management build: DTS dist/index.d.ts  2.07 KB
+packages/management build: DTS dist/index.d.cts 2.07 KB
+packages/management build: Done
+packages/server build: DTS ⚡️ Build success in 1074ms
+packages/server build: DTS dist/index.d.ts  1.85 KB
+packages/server build: DTS dist/index.d.cts 1.85 KB
+packages/sdk build: DTS ⚡️ Build success in 1081ms
+packages/sdk build: DTS dist/index.d.ts  4.45 KB
+packages/sdk build: DTS dist/index.d.cts 4.45 KB
+packages/server build: Done
+packages/sdk build: Done
+packages/openfeature build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean --external @openfeature/server-sdk
+packages/openfeature build: CLI Building entry: src/index.ts
+packages/openfeature build: CLI Using tsconfig: tsconfig.json
+packages/openfeature build: CLI tsup v8.5.1
+packages/openfeature build: CLI Target: es2022
+packages/openfeature build: CLI Cleaning output folder
+packages/openfeature build: ESM Build start
+packages/openfeature build: CJS Build start
+packages/openfeature build: CJS dist/index.cjs     5.40 KB
+packages/openfeature build: CJS dist/index.cjs.map 8.51 KB
+packages/openfeature build: CJS ⚡️ Build success in 17ms
+packages/openfeature build: ESM dist/index.js     4.19 KB
+packages/openfeature build: ESM dist/index.js.map 8.50 KB
+packages/openfeature build: ESM ⚡️ Build success in 17ms
+packages/openfeature build: DTS Build start
+packages/openfeature build: DTS ⚡️ Build success in 515ms
+packages/openfeature build: DTS dist/index.d.ts  1.41 KB
+packages/openfeature build: DTS dist/index.d.cts 1.41 KB
+packages/openfeature build: Done
+Scope: 6 of 7 workspace projects
+packages/core typecheck$ tsc --noEmit
+packages/core typecheck: Done
+packages/management typecheck$ tsc --noEmit
+packages/server typecheck$ tsc --noEmit
+packages/sdk typecheck$ tsc --noEmit
+packages/management typecheck: Done
+packages/server typecheck: Done
+packages/sdk typecheck: Done
+packages/openfeature typecheck$ tsc --noEmit
+packages/openfeature typecheck: Done
+$ vitest run --coverage
+
+ RUN  v5.0.0 /Users/liam/Desktop/CoDuck/flags
+      Coverage enabled with v8
+
+
+ Test Files  7 passed (7)
+      Tests  71 passed (71)
+   Start at  00:54:04
+   Duration  5.58s (tests 86%, transform 9%, import 4%, worker 1%)
+
+ % Coverage report from v8
+-----------------|---------|----------|---------|---------|---------------------
+File             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s   
+-----------------|---------|----------|---------|---------|---------------------
+All files        |   78.91 |    76.39 |   85.57 |   82.65 |                     
+ core/src        |   76.17 |    83.42 |   81.81 |   77.06 |                     
+  evaluate.ts    |    84.9 |    88.37 |   79.16 |   89.53 | ...,141,167,248-275 
+  validation.ts  |   70.95 |    80.72 |   81.48 |   71.05 | ...,482,501,509-515 
+ management/src  |   74.07 |    79.38 |      84 |   80.43 |                     
+  index.ts       |   74.07 |    79.38 |      84 |   80.43 | ...-172,189,238-248 
+ openfeature/src |   48.38 |    33.33 |      80 |    55.1 |                     
+  index.ts       |   48.38 |    33.33 |      80 |    55.1 | ...-47,60-64,98,110 
+ sdk/src         |   86.96 |    77.82 |    87.5 |   92.81 |                     
+  client.ts      |   88.31 |       83 |    87.5 |   93.57 | ...,144,223-231,270 
+  sources.ts     |   85.92 |    73.55 |    87.5 |   92.16 | ...-259,262,270,288 
+ server/src      |   81.08 |    71.25 |   90.47 |   83.82 |                     
+  server.ts      |   80.92 |     71.2 |   95.83 |   82.69 | ...-243,267-269,273 
+  store.ts       |   81.39 |    71.42 |   83.33 |   86.07 | ...-118,126,156-158 
+-----------------|---------|----------|---------|---------|---------------------
+
+=============================== Coverage summary ===============================
+Statements   : 78.91% ( 902/1143 )
+Branches     : 76.39% ( 699/915 )
+Functions    : 85.57% ( 172/201 )
+Lines        : 82.65% ( 834/1009 )
+================================================================================
+$ pnpm -r --if-present build
+Scope: 6 of 7 workspace projects
+packages/core build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/core build: CLI Building entry: src/index.ts
+packages/core build: CLI Using tsconfig: tsconfig.json
+packages/core build: CLI tsup v8.5.1
+packages/core build: CLI Target: es2022
+packages/core build: CLI Cleaning output folder
+packages/core build: ESM Build start
+packages/core build: CJS Build start
+packages/core build: ESM dist/index.js     23.98 KB
+packages/core build: ESM dist/index.js.map 44.78 KB
+packages/core build: ESM ⚡️ Build success in 54ms
+packages/core build: CJS dist/index.cjs     25.56 KB
+packages/core build: CJS dist/index.cjs.map 45.72 KB
+packages/core build: CJS ⚡️ Build success in 54ms
+packages/core build: DTS Build start
+packages/core build: DTS ⚡️ Build success in 574ms
+packages/core build: DTS dist/index.d.ts  5.02 KB
+packages/core build: DTS dist/index.d.cts 5.02 KB
+packages/core build: Done
+packages/management build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/server build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/sdk build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/management build: CLI Building entry: src/index.ts
+packages/server build: CLI Building entry: src/index.ts
+packages/management build: CLI Using tsconfig: tsconfig.json
+packages/management build: CLI tsup v8.5.1
+packages/sdk build: CLI Building entry: src/index.ts
+packages/server build: CLI Using tsconfig: tsconfig.json
+packages/server build: CLI tsup v8.5.1
+packages/sdk build: CLI Using tsconfig: tsconfig.json
+packages/sdk build: CLI tsup v8.5.1
+packages/management build: CLI Target: es2022
+packages/server build: CLI Target: es2022
+packages/sdk build: CLI Target: es2022
+packages/management build: CLI Cleaning output folder
+packages/server build: CLI Cleaning output folder
+packages/sdk build: CLI Cleaning output folder
+packages/management build: ESM Build start
+packages/management build: CJS Build start
+packages/server build: ESM Build start
+packages/server build: CJS Build start
+packages/sdk build: ESM Build start
+packages/sdk build: CJS Build start
+packages/management build: CJS dist/index.cjs     8.97 KB
+packages/management build: CJS dist/index.cjs.map 14.87 KB
+packages/management build: CJS ⚡️ Build success in 24ms
+packages/management build: ESM dist/index.js     7.72 KB
+packages/management build: ESM dist/index.js.map 14.81 KB
+packages/management build: ESM ⚡️ Build success in 25ms
+packages/server build: CJS dist/index.cjs     15.08 KB
+packages/server build: CJS dist/index.cjs.map 26.25 KB
+packages/server build: CJS ⚡️ Build success in 27ms
+packages/server build: ESM dist/index.js     13.60 KB
+packages/server build: ESM dist/index.js.map 25.92 KB
+packages/server build: ESM ⚡️ Build success in 27ms
+packages/sdk build: ESM dist/index.js     18.09 KB
+packages/sdk build: ESM dist/index.js.map 34.95 KB
+packages/sdk build: ESM ⚡️ Build success in 31ms
+packages/sdk build: CJS dist/index.cjs     19.60 KB
+packages/sdk build: CJS dist/index.cjs.map 34.98 KB
+packages/sdk build: CJS ⚡️ Build success in 31ms
+packages/server build: DTS Build start
+packages/sdk build: DTS Build start
+packages/management build: DTS Build start
+packages/management build: DTS ⚡️ Build success in 920ms
+packages/management build: DTS dist/index.d.ts  2.07 KB
+packages/management build: DTS dist/index.d.cts 2.07 KB
+packages/management build: Done
+packages/sdk build: DTS ⚡️ Build success in 971ms
+packages/sdk build: DTS dist/index.d.ts  4.45 KB
+packages/sdk build: DTS dist/index.d.cts 4.45 KB
+packages/sdk build: Done
+packages/server build: DTS ⚡️ Build success in 1002ms
+packages/server build: DTS dist/index.d.ts  1.85 KB
+packages/server build: DTS dist/index.d.cts 1.85 KB
+packages/server build: Done
+packages/openfeature build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean --external @openfeature/server-sdk
+packages/openfeature build: CLI Building entry: src/index.ts
+packages/openfeature build: CLI Using tsconfig: tsconfig.json
+packages/openfeature build: CLI tsup v8.5.1
+packages/openfeature build: CLI Target: es2022
+packages/openfeature build: CLI Cleaning output folder
+packages/openfeature build: ESM Build start
+packages/openfeature build: CJS Build start
+packages/openfeature build: ESM dist/index.js     4.19 KB
+packages/openfeature build: ESM dist/index.js.map 8.50 KB
+packages/openfeature build: ESM ⚡️ Build success in 15ms
+packages/openfeature build: CJS dist/index.cjs     5.40 KB
+packages/openfeature build: CJS dist/index.cjs.map 8.51 KB
+packages/openfeature build: CJS ⚡️ Build success in 15ms
+packages/openfeature build: DTS Build start
+packages/openfeature build: DTS ⚡️ Build success in 507ms
+packages/openfeature build: DTS dist/index.d.ts  1.41 KB
+packages/openfeature build: DTS dist/index.d.cts 1.41 KB
+packages/openfeature build: Done
+$ pnpm -r --if-present publint
+Scope: 6 of 7 workspace projects
+packages/core publint$ publint
+packages/test-vectors publint$ publint
+packages/test-vectors publint: Running publint v0.3.24 for @coduck/flags-test-vectors...
+packages/core publint: Running publint v0.3.24 for @coduck/flags-core...
+packages/test-vectors publint: Packing files with `pnpm pack`...
+packages/core publint: Packing files with `pnpm pack`...
+packages/test-vectors publint: Linting...
+packages/test-vectors publint: All good!
+packages/core publint: Linting...
+packages/test-vectors publint: Done
+packages/core publint: All good!
+packages/core publint: Done
+packages/management publint$ publint
+packages/sdk publint$ publint
+packages/server publint$ publint
+packages/server publint: Running publint v0.3.24 for @coduck/flags-server...
+packages/management publint: Running publint v0.3.24 for @coduck/flags-management...
+packages/sdk publint: Running publint v0.3.24 for @coduck/flags...
+packages/management publint: Packing files with `pnpm pack`...
+packages/sdk publint: Packing files with `pnpm pack`...
+packages/server publint: Packing files with `pnpm pack`...
+packages/sdk publint: Linting...
+packages/server publint: Linting...
+packages/management publint: Linting...
+packages/server publint: All good!
+packages/sdk publint: All good!
+packages/management publint: All good!
+packages/server publint: Done
+packages/sdk publint: Done
+packages/management publint: Done
+packages/openfeature publint$ publint
+packages/openfeature publint: Running publint v0.3.24 for @coduck/flags-openfeature...
+packages/openfeature publint: Packing files with `pnpm pack`...
+packages/openfeature publint: Linting...
+packages/openfeature publint: All good!
+packages/openfeature publint: Done
+$ pnpm build && node scripts/package-smoke.mjs
+$ pnpm -r --if-present build
+Scope: 6 of 7 workspace projects
+packages/core build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/core build: CLI Building entry: src/index.ts
+packages/core build: CLI Using tsconfig: tsconfig.json
+packages/core build: CLI tsup v8.5.1
+packages/core build: CLI Target: es2022
+packages/core build: CLI Cleaning output folder
+packages/core build: ESM Build start
+packages/core build: CJS Build start
+packages/core build: CJS dist/index.cjs     25.56 KB
+packages/core build: CJS dist/index.cjs.map 45.72 KB
+packages/core build: CJS ⚡️ Build success in 25ms
+packages/core build: ESM dist/index.js     23.98 KB
+packages/core build: ESM dist/index.js.map 44.78 KB
+packages/core build: ESM ⚡️ Build success in 25ms
+packages/core build: DTS Build start
+packages/core build: DTS ⚡️ Build success in 666ms
+packages/core build: DTS dist/index.d.ts  5.02 KB
+packages/core build: DTS dist/index.d.cts 5.02 KB
+packages/core build: Done
+packages/sdk build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/server build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/management build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean
+packages/server build: CLI Building entry: src/index.ts
+packages/server build: CLI Using tsconfig: tsconfig.json
+packages/server build: CLI tsup v8.5.1
+packages/management build: CLI Building entry: src/index.ts
+packages/management build: CLI Using tsconfig: tsconfig.json
+packages/management build: CLI tsup v8.5.1
+packages/sdk build: CLI Building entry: src/index.ts
+packages/server build: CLI Target: es2022
+packages/sdk build: CLI Using tsconfig: tsconfig.json
+packages/sdk build: CLI tsup v8.5.1
+packages/server build: CLI Cleaning output folder
+packages/management build: CLI Target: es2022
+packages/server build: ESM Build start
+packages/server build: CJS Build start
+packages/management build: CLI Cleaning output folder
+packages/sdk build: CLI Target: es2022
+packages/management build: ESM Build start
+packages/management build: CJS Build start
+packages/sdk build: CLI Cleaning output folder
+packages/sdk build: ESM Build start
+packages/sdk build: CJS Build start
+packages/server build: ESM dist/index.js     13.60 KB
+packages/server build: ESM dist/index.js.map 25.92 KB
+packages/server build: ESM ⚡️ Build success in 31ms
+packages/server build: CJS dist/index.cjs     15.08 KB
+packages/server build: CJS dist/index.cjs.map 26.25 KB
+packages/server build: CJS ⚡️ Build success in 32ms
+packages/management build: ESM dist/index.js     7.72 KB
+packages/management build: ESM dist/index.js.map 14.81 KB
+packages/management build: ESM ⚡️ Build success in 31ms
+packages/management build: CJS dist/index.cjs     8.97 KB
+packages/management build: CJS dist/index.cjs.map 14.87 KB
+packages/management build: CJS ⚡️ Build success in 32ms
+packages/sdk build: CJS dist/index.cjs     19.60 KB
+packages/sdk build: CJS dist/index.cjs.map 34.98 KB
+packages/sdk build: CJS ⚡️ Build success in 33ms
+packages/sdk build: ESM dist/index.js     18.09 KB
+packages/sdk build: ESM dist/index.js.map 34.95 KB
+packages/sdk build: ESM ⚡️ Build success in 33ms
+packages/server build: DTS Build start
+packages/sdk build: DTS Build start
+packages/management build: DTS Build start
+packages/management build: DTS ⚡️ Build success in 1086ms
+packages/management build: DTS dist/index.d.ts  2.07 KB
+packages/management build: DTS dist/index.d.cts 2.07 KB
+packages/management build: Done
+packages/server build: DTS ⚡️ Build success in 1143ms
+packages/server build: DTS dist/index.d.ts  1.85 KB
+packages/server build: DTS dist/index.d.cts 1.85 KB
+packages/server build: Done
+packages/sdk build: DTS ⚡️ Build success in 1187ms
+packages/sdk build: DTS dist/index.d.ts  4.45 KB
+packages/sdk build: DTS dist/index.d.cts 4.45 KB
+packages/sdk build: Done
+packages/openfeature build$ tsup src/index.ts --format esm,cjs --dts --sourcemap --clean --external @openfeature/server-sdk
+packages/openfeature build: CLI Building entry: src/index.ts
+packages/openfeature build: CLI Using tsconfig: tsconfig.json
+packages/openfeature build: CLI tsup v8.5.1
+packages/openfeature build: CLI Target: es2022
+packages/openfeature build: CLI Cleaning output folder
+packages/openfeature build: ESM Build start
+packages/openfeature build: CJS Build start
+packages/openfeature build: CJS dist/index.cjs     5.40 KB
+packages/openfeature build: CJS dist/index.cjs.map 8.51 KB
+packages/openfeature build: CJS ⚡️ Build success in 14ms
+packages/openfeature build: ESM dist/index.js     4.19 KB
+packages/openfeature build: ESM dist/index.js.map 8.50 KB
+packages/openfeature build: ESM ⚡️ Build success in 15ms
+packages/openfeature build: DTS Build start
+packages/openfeature build: DTS ⚡️ Build success in 506ms
+packages/openfeature build: DTS dist/index.d.ts  1.41 KB
+packages/openfeature build: DTS dist/index.d.cts 1.41 KB
+packages/openfeature build: Done
+{"packages":5,"formats":["esm","cjs"],"passed":true}
+$ node scripts/verify-docs.mjs
+{"documentationExamples":1,"localLinks":29,"passed":true}
+$ node --test scripts/release-policy.test.mjs
+✔ only explicit version tags can be released (1.152959ms)
+✔ only complete, clean, verified and unchanged archives can publish (3.817167ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52.390875

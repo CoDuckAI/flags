@@ -1,0 +1,6 @@
+68a7d6f7b192ad934faef01bcccc5b40e46a235aac072edd65fa9c223dc4ad2d  coduckai-flags-core-0.1.0.tgz
+385eced448810f39a49494310ab54a657b628aca55b6dc93d00d3812f41fbb85  coduckai-flags-0.1.0.tgz
+84c3cc550f6a046a504823d54632d62ae9c6e7c401d3e6d7d23c13ce45e03e6c  coduckai-flags-management-0.1.0.tgz
+4c6b5b957762882a68963d6de2c4b0279b3b8d62803afbc56a531e7402839052  coduckai-flags-server-0.1.0.tgz
+7063928603a9bd810edd590d510daf1f83a0d02bbc3e0ce5025e4d6368e5a30f  coduckai-flags-openfeature-0.1.0.tgz
+530c03fe211a349f853b9feb228de7400ceca02cecf68a3cd012132bb149c52f  coduckai-flags-test-vectors-0.1.0.tgz

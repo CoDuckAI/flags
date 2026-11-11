@@ -1,0 +1,135 @@
+{
+  "version": "0.1.0",
+  "gitCommit": "e24e70a8fa4e32cf3967b59a1800d8f9a5399165",
+  "gitDirty": false,
+  "generatedAt": "2026-09-04T06:05:25.532Z",
+  "node": "v26.5.0",
+  "toolchain": {
+    "typescript": "5.9.3",
+    "nodeTypes": "24.13.3",
+    "openFeature": "1.23.0"
+  },
+  "verified": {
+    "archiveContents": true,
+    "licenses": true,
+    "internalDependencies": true,
+    "isolatedInstall": true,
+    "esm": true,
+    "commonjs": true,
+    "typescript": true,
+    "quickstart": true,
+    "liveRollout": true
+  },
+  "packages": [
+    {
+      "name": "@coduckai/flags-core",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-core-0.1.0.tgz",
+      "bytes": 31952,
+      "sha256": "68a7d6f7b192ad934faef01bcccc5b40e46a235aac072edd65fa9c223dc4ad2d",
+      "integrity": "sha512-5KGn/oLAwbs4zEq2zaqxCsjKCRwk9C8fwCWUfBqyOi1bMLVz6XKxd7Un53yVjhFjaXqMGVa1fYn14iNEtEvSnw==",
+      "files": [
+        "package/dist/index.cjs",
+        "package/dist/index.d.cts",
+        "package/dist/index.js",
+        "package/package.json",
+        "package/ruleset.schema.json",
+        "package/dist/index.cjs.map",
+        "package/dist/index.js.map",
+        "package/README.md",
+        "package/dist/index.d.ts",
+        "package/LICENSE"
+      ]
+    },
+    {
+      "name": "@coduckai/flags",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-0.1.0.tgz",
+      "bytes": 25628,
+      "sha256": "385eced448810f39a49494310ab54a657b628aca55b6dc93d00d3812f41fbb85",
+      "integrity": "sha512-VIBFatV4VdtO7JfrFzEDiIgkLSOUvSl0APDz/Bs+vhZGmjFrxsNE0JDC+dnBHYgWQTtG8qj6VSKHwvzfe4aW+w==",
+      "files": [
+        "package/dist/index.cjs",
+        "package/dist/index.d.cts",
+        "package/dist/index.js",
+        "package/package.json",
+        "package/dist/index.cjs.map",
+        "package/dist/index.js.map",
+        "package/README.md",
+        "package/dist/index.d.ts",
+        "package/LICENSE"
+      ]
+    },
+    {
+      "name": "@coduckai/flags-management",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-management-0.1.0.tgz",
+      "bytes": 9874,
+      "sha256": "84c3cc550f6a046a504823d54632d62ae9c6e7c401d3e6d7d23c13ce45e03e6c",
+      "integrity": "sha512-SLjHflR9j+2YGKlxy87yzxBNo7z/D8r/RqgO+UM73MN3Kasaca9Iv9We5M2zGZ83DylY+swuPyTl6p3+BfHyYg==",
+      "files": [
+        "package/dist/index.cjs",
+        "package/dist/index.d.cts",
+        "package/dist/index.js",
+        "package/package.json",
+        "package/dist/index.cjs.map",
+        "package/dist/index.js.map",
+        "package/README.md",
+        "package/dist/index.d.ts",
+        "package/LICENSE"
+      ]
+    },
+    {
+      "name": "@coduckai/flags-server",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-server-0.1.0.tgz",
+      "bytes": 13472,
+      "sha256": "4c6b5b957762882a68963d6de2c4b0279b3b8d62803afbc56a531e7402839052",
+      "integrity": "sha512-XJOv5ojGwIGcfidh8CUiDvx2Bj3eY5NwjDknM6VxOutCnQunyjS5WwjhfYEBnjSIB1Z0YwBDCkQNJ369pz13Gw==",
+      "files": [
+        "package/dist/index.cjs",
+        "package/dist/index.d.cts",
+        "package/dist/index.js",
+        "package/package.json",
+        "package/dist/index.cjs.map",
+        "package/dist/index.js.map",
+        "package/README.md",
+        "package/dist/index.d.ts",
+        "package/LICENSE"
+      ]
+    },
+    {
+      "name": "@coduckai/flags-openfeature",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-openfeature-0.1.0.tgz",
+      "bytes": 6190,
+      "sha256": "7063928603a9bd810edd590d510daf1f83a0d02bbc3e0ce5025e4d6368e5a30f",
+      "integrity": "sha512-ZSWt5ALC/7RMk6VK+09of6Q5cFg3lQTiAoiUFdrmHrK2IvRtB7mgDb7QuxAxZXEHefCWY+UiKuiJE+Tf7DqMXg==",
+      "files": [
+        "package/dist/index.cjs",
+        "package/dist/index.d.cts",
+        "package/dist/index.js",
+        "package/package.json",
+        "package/dist/index.cjs.map",
+        "package/dist/index.js.map",
+        "package/README.md",
+        "package/dist/index.d.ts",
+        "package/LICENSE"
+      ]
+    },
+    {
+      "name": "@coduckai/flags-test-vectors",
+      "version": "0.1.0",
+      "filename": "coduckai-flags-test-vectors-0.1.0.tgz",
+      "bytes": 1783,
+      "sha256": "530c03fe211a349f853b9feb228de7400ceca02cecf68a3cd012132bb149c52f",
+      "integrity": "sha512-oiGqEswMh6GKelhoQm0lJy3orpIDlDLZa5JCScKtB8CJGKfCXi19C24NLHZ5UrPxnhInOoZy65GhWo+jGmG7Jg==",
+      "files": [
+        "package/package.json",
+        "package/vectors.json",
+        "package/README.md",
+        "package/LICENSE"
+      ]
+    }
+  ]
+}
