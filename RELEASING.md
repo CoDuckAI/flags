@@ -18,9 +18,9 @@ that a scope or name is yours to publish.
 ## Prepare a release
 
 1. Set the same version in all six package manifests. Update the changelog and installation status.
-2. Run `pnpm install --frozen-lockfile`, `pnpm check`, `pnpm proof` and `pnpm release:pack`.
-3. Review the complete proof recordings and their limitations. Behavioral changes require fresh
-   consumer proof; do not relabel old recordings as evidence for new behavior.
+2. Run `pnpm install --frozen-lockfile`, `pnpm check`, `pnpm protocol:check` and `pnpm release:pack`.
+3. Review consumer verification and its limitations. Behavioral changes require fresh consumer
+   checks; keep proof reports and recordings outside this public repository.
 4. Review the actual archive contents and `release/<version>/manifest.json`. It records the
    source commit, dirty state, exact hashes and successful isolated-consumer checks.
 5. Push the branch, wait for exact-head CI, and merge only with the maintainer's approval.

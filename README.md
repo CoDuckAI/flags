@@ -16,7 +16,7 @@ evaluate a flag.
 
 [Quickstart](#quickstart) · [Live rollouts](#change-a-rollout-without-redeploying) ·
 [Targeting](docs/targeting.md) · [Production guide](docs/production.md) ·
-[Proof](proof/flags-sdk/REPORT.md) · [Releases](https://github.com/CoDuckAI/flags/releases)
+[Releases](https://github.com/CoDuckAI/flags/releases)
 
 > **Available on npm:** [CoDuck Flags `0.1.0`](https://www.npmjs.com/package/@coduckai/flags).
 > An open-source, self-hostable SDK—not a hosted service.
@@ -236,31 +236,28 @@ application-owned exposure event at the actual point of use and connect it to yo
 
 ## Verification
 
-The committed baseline includes 71 automated tests, a million-evaluation monotonic ramp,
-a million-identity distribution check, 24 concurrent writers, 9 real HTTP/SSE protocol checks,
-and 38 browser assertions across eight recorded consumer journeys. Five viewport sizes were
-checked. These are synthetic accounts and a real local SDK integration—not a claim of a
-production rollout or a bug-free system.
+The verification gate runs automated SDK tests, a million-evaluation monotonic ramp,
+a million-identity distribution check, 24 concurrent writers, and 9 real HTTP/SSE protocol
+checks. These checks use synthetic accounts and a local SDK integration; they do not claim
+a production rollout.
 
 The release gate also installs the packed SDK in a clean project. The quickstart shown above
 is checked against its runnable source so documentation cannot silently drift from the example.
 
-[Assertion ledger](proof/flags-sdk/REPORT.md) ·
-[Download/open the recorded proof](proof/flags-sdk/REPORT.html) ·
-[Evidence limits](proof/flags-sdk/VALIDATION.md) · [Test source](tests)
+[Test source](tests) · [Protocol checks](scripts/verify-protocol.mjs)
 
 ## Contribute and release
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm check           # format, types, tests, coverage, packages and docs
-pnpm proof           # real HTTP/SSE protocol checks
-pnpm proof:browser   # recorded consumer journeys; needs Chrome/Playwright
+pnpm protocol:check  # real HTTP/SSE protocol checks
 pnpm release:pack    # build, pack, isolated install and consumer verification
 ```
 
-Browser proof can use `PROOF_CHROME=/path/to/chrome`; otherwise install Chromium with
-`pnpm exec playwright install chromium`. FFmpeg adds the shareable cursor-baked videos and GIF.
+Proof reports, screenshots, recordings and HAR files stay outside this public repository.
+CI rejects tracked proof/report directories and media unless an individual documentation asset
+is explicitly allowlisted under `docs/assets/`; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), the [versioned contract](SPEC.md),
 [release instructions](RELEASING.md), and [changelog](CHANGELOG.md).

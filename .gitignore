@@ -6,3 +6,8 @@ coverage/
 *.tsbuildinfo
 .coduck-flags/
 release/
+
+# Keep local proof packs and reports out of public source control.
+proof/
+**/proof-*/
+report*/

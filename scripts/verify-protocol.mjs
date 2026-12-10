@@ -1,13 +1,9 @@
 import assert from "node:assert/strict";
-import { mkdir, writeFile } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
-import { dirname, join } from "node:path";
 import { performance } from "node:perf_hooks";
-import { createClient, httpSource } from "../../packages/sdk/dist/index.js";
-import { createFlagServer, MemoryRulesetStore } from "../../packages/server/dist/index.js";
-import { booleanFlag, createManagementClient } from "../../packages/management/dist/index.js";
+import { createClient, httpSource } from "../packages/sdk/dist/index.js";
+import { createFlagServer, MemoryRulesetStore } from "../packages/server/dist/index.js";
+import { booleanFlag, createManagementClient } from "../packages/management/dist/index.js";
 
-const directory = process.env.FLAGS_PROOF_OUTPUT ?? dirname(fileURLToPath(import.meta.url));
 const results = [];
 const readKey = "proof-read-key-123456789";
 const adminKey = "proof-admin-key-12345678";
@@ -44,7 +40,6 @@ const server = createFlagServer({
 let flags;
 let started;
 let error;
-const startedAt = new Date().toISOString();
 
 try {
   started = await server.start();
@@ -147,56 +142,5 @@ const passed = results.filter((result) => result.pass).length;
 const failed =
   results.filter((result) => !result.pass).length +
   (error && !results.some((result) => !result.pass) ? 1 : 0);
-const report = {
-  title: "CoDuck Flags SDK consumer proof",
-  startedAt,
-  finishedAt: new Date().toISOString(),
-  scope: "Built SDK packages against the real embedded reference server over HTTP and SSE",
-  limitations: [
-    "This is a headless library; there is no browser UI or screenshot claim.",
-    "This does not claim a CoDuck production integration, PR-environment application journey, npm publication, or multi-node control-plane availability."
-  ],
-  passed,
-  failed,
-  error,
-  results
-};
-
-await mkdir(directory, { recursive: true });
-await writeFile(join(directory, "protocol-report.json"), `${JSON.stringify(report, null, 2)}\n`);
-await writeFile(
-  join(directory, "PROTOCOL.md"),
-  [
-    "# CoDuck Flags SDK consumer proof",
-    "",
-    `**${failed === 0 ? "PASS" : "FAIL"} — ${passed} passed, ${failed} failed.**`,
-    "",
-    `Run: ${startedAt}`,
-    "",
-    "The runner imports the built distribution packages and starts the actual reference server.",
-    "Management changes travel through authenticated HTTP, and a separate runtime client receives them over SSE.",
-    "No network mocks, fixture-only application mode, UI simulation, or fabricated recording is used.",
-    "",
-    "| Journey | Promise | Result | Evidence |",
-    "| --- | --- | --- | --- |",
-    ...results.map(
-      (result) =>
-        `| ${result.journey} | ${result.step} | ${result.pass ? "PASS" : "FAIL"} | ${result.note} |`
-    ),
-    "",
-    "## Limitations",
-    "",
-    ...report.limitations.map((limitation) => `- ${limitation}`),
-    ...(error ? ["", "## Error", "", error] : []),
-    "",
-    "## Reproduce",
-    "",
-    "```bash",
-    "pnpm build",
-    "node proof/flags-sdk/protocol.mjs",
-    "```",
-    ""
-  ].join("\n")
-);
-console.log(JSON.stringify({ passed, failed, report: join(directory, "PROTOCOL.md"), error }));
+console.log(JSON.stringify({ passed, failed, error }));
 if (failed > 0) process.exitCode = 1;
