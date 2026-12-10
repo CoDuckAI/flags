@@ -31,7 +31,14 @@ for (const [, file, code] of examples) {
     "quickstart must produce its documented result"
   );
 }
-const files = ["README.md", "RELEASING.md", "docs/targeting.md", "docs/production.md"];
+const files = [
+  "README.md",
+  "RELEASING.md",
+  "CONTRIBUTING.md",
+  "PHASE-0-SPEC.md",
+  "docs/targeting.md",
+  "docs/production.md"
+];
 let links = 0;
 for (const file of files) {
   const markdown = readFileSync(resolve(root, file), "utf8");

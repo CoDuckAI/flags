@@ -25,10 +25,10 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
           cache: pnpm
+      - name: Reject public proof, reports and unapproved media
+        run: node scripts/check-public-artifacts.mjs
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
-      - run: pnpm proof
-        env:
-          FLAGS_PROOF_OUTPUT: ${{ runner.temp }}/flags-protocol-proof
+      - run: pnpm protocol:check
       - run: pnpm benchmark
       - run: pnpm release:pack

@@ -44,9 +44,7 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
-      - run: pnpm proof
-        env:
-          FLAGS_PROOF_OUTPUT: ${{ runner.temp }}/flags-protocol-proof
+      - run: pnpm protocol:check
       - run: pnpm release:pack
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:

@@ -12,4 +12,4 @@ Use these maintained documents instead:
 - [`README.md`](./README.md) — package map, quickstart, operating model, and safety behavior.
 - [`SPEC.md`](./SPEC.md) — normative ruleset, evaluation, bucketing, and delivery contracts.
 - [`SECURITY.md`](./SECURITY.md) — trust boundaries and vulnerability reporting.
-- [`proof/flags-sdk/REPORT.md`](./proof/flags-sdk/REPORT.md) — executable consumer proof.
+- [`tests/`](./tests/) — executable SDK tests.
